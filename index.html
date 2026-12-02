@@ -21,9 +21,9 @@ footer{text-align:center;padding:30px;color:#bdb4a5;border-top:1px solid #e8c477
 <section id="details"><div class="wrap"><h2 class="heading reveal">נשמח לראותכם</h2><p class="sub reveal">רגעים של אהבה, שמחה והתחלה חדשה</p><div class="cards">
 <article class="card reveal"><div class="icon">✧</div><h3>תאריך החתונה</h3><p>יום ראשון<br>24 בינואר 2027<br>ט״ז בשבט תשפ״ז</p></article>
 <article class="card reveal"><div class="icon">◷</div><h3>שעת האירוע</h3><p>שעה 19:00<br>פרטי קבלת הפנים יעודכנו בהמשך</p></article>
-<article class="card reveal" id="location"><div class="icon">⌖</div><h3>מיקום האולם</h3><p>האולם והכתובת עדיין לא נסגרו.<br><strong style="color:var(--cream)">פרטי המקום יעודכנו בהמשך</strong></p></article></div>
+<article class="card reveal" id="location"><div class="icon">⌖</div><h3>מיקום האולם</h3><p>עדיין לא סגרנו אולם.<br><strong style="color:var(--cream)">הכתובת ופרטי המקום יתווספו לאחר שנבחר אולם</strong></p></article></div>
 <div class="family reveal"><div class="fam"><small>הורי החתן</small><p>שי וקרן צרבינסקי</p></div><div class="fam"><small>הורי הכלה</small><p>נועם וגילי רוט</p></div></div></div></section>
-<section class="rsvp" id="rsvp"><div class="panel reveal"><div class="orn">♡</div><h2 class="heading">אישור הגעה</h2><p>פרטי אישור ההגעה יפורסמו בהמשך,<br>לאחר סגירת האולם והכתובת.</p><a class="btn" href="#home">חזרה לראש העמוד ↑</a></div></section>
+<section class="rsvp" id="rsvp"><div class="panel reveal"><div class="orn">♡</div><h2 class="heading">אישור הגעה</h2><p>האולם עדיין לא נסגר, ולכן אין כתובת סופית.<br>נעדכן את פרטי המקום ואישור ההגעה בהמשך.</p><a class="btn" href="#home">חזרה לראש העמוד ↑</a></div></section>
 <footer>באהבה ובשמחה · לוי & פראדי ♥</footer>
 <script>
 const date=new Date("2027-01-24T19:00:00+02:00").getTime();function update(){let d=Math.max(0,date-Date.now());let a=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];document.querySelectorAll("#timer b").forEach((e,i)=>e.textContent=String(a[i]).padStart(2,"0"))}update();setInterval(update,1000);
